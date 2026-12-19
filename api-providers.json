@@ -183,6 +183,12 @@
     "tool_choice_mode": "auto",
     "type": "cloud"
   },
+  "teapotrouter": {
+    "name": "Teapot Router",
+    "url": "https://api.teapotrouter.com/v1/chat/completions",
+    "format": "openai",
+    "type": "cloud"
+  },
   "vercel": {
     "name": "Vercel AI Gateway",
     "url": "https://ai-gateway.vercel.sh/v1/chat/completions",

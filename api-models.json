@@ -6955,6 +6955,7 @@
       "speed_measured_on": "2026-11-17@03-25-45.478"
     }
   ],
+  "teapotrouter": [],
   "vercel": [
     {
       "name": "stealth/glyph-cluster",
