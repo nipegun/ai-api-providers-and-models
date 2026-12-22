@@ -323,5 +323,12 @@
     "max_tokens_field": "max_tokens",
     "tool_choice_mode": "auto",
     "type": "lan"
+  },
+  "vooqi": {
+    "name": "Vooqi (伍六七API)",
+    "url": "https://vooqi.xyz/v1/chat/completions",
+    "format": "openai",
+    "url_responses": "https://vooqi.xyz/v1/responses",
+    "type": "cloud"
   }
 }
